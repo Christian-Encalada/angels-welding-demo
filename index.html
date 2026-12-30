@@ -133,7 +133,7 @@ if (typeof module !== 'undefined') tailwind.config = globalThis.tailwind.config;
 
     <!-- 1. STICKY HEADER -->
     <header class="sticky top-0 z-50 bg-surface border-b border-outline">
-      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-10 xl:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
         <!-- Left: Architectural Wordmark -->
         <a href="#top" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
           <span class="w-2 h-6 bg-primary inline-block rounded-none" aria-hidden="true"></span>
@@ -141,7 +141,7 @@ if (typeof module !== 'undefined') tailwind.config = globalThis.tailwind.config;
         </a>
 
         <!-- Center: Concise Navigation Links -->
-        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-xl">
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-5 xl:gap-gutter-xl">
           <a href="#services" data-i18n="nav.services" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Services</a>
           <a href="#gate-openers" data-i18n="nav.openers" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Gate Openers</a>
           <a href="#service-area" data-i18n="nav.area" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Service Area</a>
@@ -168,7 +168,7 @@ if (typeof module !== 'undefined') tailwind.config = globalThis.tailwind.config;
             data-component-id="button-primary"
             data-component-type="button"
             data-component-variant="primary"
-            class="inline-flex items-center justify-center px-gutter-lg py-3 bg-primary text-on-primary rounded-sm font-label text-label-lg uppercase tracking-wider hover:bg-primary-light transition-colors duration-state-change whitespace-nowrap"
+            class="inline-flex items-center justify-center px-5 py-3 bg-primary text-on-primary rounded-sm font-label text-label-lg uppercase tracking-wider hover:bg-primary-light transition-colors duration-state-change whitespace-nowrap"
           >
             <span data-i18n="nav.cta" data-design-text-token="label-lg">Free Estimate</span>
           </a>
@@ -688,11 +688,11 @@ if (typeof module !== 'undefined') tailwind.config = globalThis.tailwind.config;
             </p>
           </div>
 
-          <nav aria-label="Footer Navigation" class="flex flex-wrap items-center gap-gutter-xl">
-            <a href="#services" data-i18n="nav.services" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">Services</a>
-            <a href="#gate-openers" data-i18n="nav.openers" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">Gate Openers</a>
-            <a href="#service-area" data-i18n="nav.area" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">Service Area</a>
-            <a href="#estimate" data-i18n="nav.contact" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">Contact</a>
+          <nav aria-label="Footer Navigation" class="flex flex-wrap lg:flex-nowrap items-center gap-gutter-lg shrink-0">
+            <a href="#services" data-i18n="nav.services" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change whitespace-nowrap">Services</a>
+            <a href="#gate-openers" data-i18n="nav.openers" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change whitespace-nowrap">Gate Openers</a>
+            <a href="#service-area" data-i18n="nav.area" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change whitespace-nowrap">Service Area</a>
+            <a href="#estimate" data-i18n="nav.contact" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change whitespace-nowrap">Contact</a>
           </nav>
 
           <div class="flex flex-wrap items-center gap-gutter-lg">
