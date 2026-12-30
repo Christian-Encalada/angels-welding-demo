@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Angels Welding — Custom Architectural Metalwork &amp; Wrought Iron | Conroe &amp; Greater Houston, TX</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#C89B53',
+        'on-primary': '#0D0F12',
+        'primary-light': '#DFB977',
+        'on-primary-light': '#0D0F12',
+        'surface': '#0D0F12',
+        'on-surface': '#F5F2EB',
+        'surface-container': '#14171D',
+        'on-surface-container': '#F5F2EB',
+        'surface-container-high': '#1C2028',
+        'on-surface-container-high': '#F5F2EB',
+        'on-surface-muted': '#A5A8B0',
+        'outline': '#2A303C',
+        'outline-bronze': '#524127',
+        'success': '#4ADE80',
+        'on-success': '#0D0F12',
+        'error': '#FF5449',
+        'on-error': '#0D0F12',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'card-pad': '32px',
+        'section-sm': '64px',
+        'section-lg': '112px',
+        'page-margin': '80px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '70px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '350ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') tailwind.config = globalThis.tailwind.config;
+  </script>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+
+  <style id="scroll-reveal-styles">
+    html { scroll-behavior: smooth; }
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-on-scroll.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-on-scroll {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary overflow-x-hidden">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- 1. STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-surface border-b border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <!-- Left: Architectural Wordmark -->
+        <a href="#top" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+          <span class="w-2 h-6 bg-primary inline-block rounded-none" aria-hidden="true"></span>
+          <span class="font-display text-title-lg tracking-widest uppercase text-on-surface whitespace-nowrap" data-design-text-token="title-lg">ANGELS WELDING</span>
+        </a>
+
+        <!-- Center: Concise Navigation Links -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="#services" data-i18n="nav.services" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Services</a>
+          <a href="#gate-openers" data-i18n="nav.openers" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Gate Openers</a>
+          <a href="#service-area" data-i18n="nav.area" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Service Area</a>
+          <a href="#estimate" data-i18n="nav.contact" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <!-- Right: EN/ES Toggle, Phone, Free Estimate CTA -->
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <!-- Language Toggle Pill -->
+          <div role="group" aria-label="Language toggle" class="inline-flex items-center bg-surface-container border border-outline rounded-full p-gutter-xs">
+            <button type="button" id="lang-en" onclick="setLanguage('en')" class="px-3 py-1 rounded-full font-label text-label-sm uppercase bg-primary text-on-primary transition-colors duration-state-change" aria-pressed="true">EN</button>
+            <button type="button" id="lang-es" onclick="setLanguage('es')" class="px-3 py-1 rounded-full font-label text-label-sm uppercase text-on-surface-muted hover:text-on-surface transition-colors duration-state-change" aria-pressed="false">ES</button>
+          </div>
+
+          <!-- Click-to-call Phone Link -->
+          <a href="tel:9367605475" class="hidden md:inline-flex items-center gap-gutter-xs font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change whitespace-nowrap tabular-nums">
+            <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">call</span>
+            <span data-design-text-token="label-lg">(936) 760-5475</span>
+          </a>
+
+          <!-- Brushed-Bronze Free Estimate Button -->
+          <a
+            href="#estimate"
+            data-component-id="button-primary"
+            data-component-type="button"
+            data-component-variant="primary"
+            class="inline-flex items-center justify-center px-gutter-lg py-3 bg-primary text-on-primary rounded-sm font-label text-label-lg uppercase tracking-wider hover:bg-primary-light transition-colors duration-state-change whitespace-nowrap"
+          >
+            <span data-i18n="nav.cta" data-design-text-token="label-lg">Free Estimate</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- 2. FULL-BLEED HERO -->
+      <section class="relative bg-surface overflow-hidden border-b border-outline">
+        <div class="relative min-h-[680px] flex items-center">
+          <!-- Background Photograph -->
+          <img
+            src="./images/hero_iron_gate.jpg"
+            alt="Custom wrought-iron estate driveway gate crafted by Angels Welding at dusk"
+            class="absolute inset-0 w-full h-full object-cover object-center"
+          />
+          <!-- Rich Dark Gradient Scrim for Effortless Legibility -->
+          <div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/85 to-surface/25" aria-hidden="true"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-surface/40" aria-hidden="true"></div>
+
+          <!-- Hero Content -->
+          <div class="relative z-10 w-full max-w-7xl mx-auto px-gutter-lg lg:px-page-margin py-section-lg">
+            <div class="max-w-2xl flex flex-col gap-gutter-lg">
+              <p data-i18n="hero.eyebrow" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary tracking-widest">
+                CONROE &amp; GREATER HOUSTON, TX • HABLAMOS ESPAÑOL
+              </p>
+
+              <h1 data-i18n="hero.headline" data-design-text-token="display-xl" class="font-display text-display-xl-mobile lg:text-display-xl text-on-surface text-balance">
+                Architectural Ironwork &amp; Custom Welding
+              </h1>
+
+              <p data-i18n="hero.subheadline" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-muted max-w-prose text-pretty">
+                Bespoke residential and commercial metalwork by Angel Garcia—custom wrought-iron gates, spiral staircases, metal buildings, automatic gate operators, and precision welding repairs.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+                <a
+                  href="#estimate"
+                  data-component-id="button-primary"
+                  data-component-type="button"
+                  data-component-variant="primary"
+                  class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md bg-primary text-on-primary rounded-sm font-label text-label-lg uppercase tracking-wider hover:bg-primary-light transition-colors duration-state-change"
+                >
+                  <span data-i18n="hero.ctaPrimary" data-design-text-token="label-lg">Request Free Estimate</span>
+                </a>
+
+                <a
+                  href="tel:9367605475"
+                  data-component-id="button-secondary"
+                  data-component-type="button"
+                  data-component-variant="secondary"
+                  class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md bg-surface-container text-on-surface border border-outline-bronze rounded-sm font-label text-label-lg uppercase tracking-wider hover:bg-surface-container-high hover:border-primary transition-colors duration-state-change tabular-nums"
+                >
+                  <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">call</span>
+                  <span data-i18n="hero.ctaSecondary" data-design-text-token="label-lg">Call (936) 760-5475</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. SERVICES SHOWCASE (2x2 Photography-Rich Grid) -->
+      <section id="services" class="py-section-lg bg-surface border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin">
+          <!-- Section Header -->
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg mb-section-sm">
+            <div class="max-w-2xl flex flex-col gap-gutter-sm">
+              <span data-i18n="services.eyebrow" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Craftsmanship &amp; Capabilities</span>
+              <h2 data-i18n="services.title" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance">
+                Custom Fabrication &amp; Welding Services
+              </h2>
+            </div>
+            <p data-i18n="services.subtitle" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted max-w-md text-pretty">
+              Built for residential estates and commercial properties with enduring structural integrity and clean architectural lines.
+            </p>
+          </div>
+
+          <!-- 2x2 Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
+            <!-- Pillar 1: Spiral Stairs & Railings -->
+            <article
+              data-component-id="card-elevated"
+              data-component-type="card"
+              data-component-variant="elevated"
+              class="bg-surface-container border border-outline rounded-sm overflow-hidden flex flex-col h-full hover:border-outline-bronze transition-colors duration-state-change"
+            >
+              <div class="h-80 w-full bg-surface-container-high overflow-hidden">
+                <img
+                  src="./images/service_spiral_stairs.jpg"
+                  alt="Custom fabricated matte-black wrought-iron spiral staircase and balcony railing"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div class="p-card-pad flex flex-col gap-gutter-sm flex-1 justify-between">
+                <div class="flex flex-col gap-gutter-sm">
+                  <span data-i18n="service1.tag" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Fabrication &amp; Repair</span>
+                  <h3 data-i18n="service1.title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Spiral Stairs &amp; Railings</h3>
+                  <p data-i18n="service1.desc" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                    Custom spiral staircases, interior and exterior stair railings, and architectural balcony railings—precision fabricated and repaired to fit your space.
+                  </p>
+                </div>
+                <div class="pt-gutter-md border-t border-outline mt-gutter-md">
+                  <a href="#estimate" data-i18n="services.inquire" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-primary-light transition-colors duration-state-change">
+                    <span>Request Estimate</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Pillar 2: Custom Gates & Automatic Openers -->
+            <article
+              data-component-id="card-elevated"
+              data-component-type="card"
+              data-component-variant="elevated"
+              class="bg-surface-container border border-outline rounded-sm overflow-hidden flex flex-col h-full hover:border-outline-bronze transition-colors duration-state-change"
+            >
+              <div class="h-80 w-full bg-surface-container-high overflow-hidden">
+                <img
+                  src="./images/service_custom_gates.jpg"
+                  alt="Custom wrought-iron driveway entry gate with automatic gate operator"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div class="p-card-pad flex flex-col gap-gutter-sm flex-1 justify-between">
+                <div class="flex flex-col gap-gutter-sm">
+                  <span data-i18n="service2.tag" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Driveway &amp; Entry Automation</span>
+                  <h3 data-i18n="service2.title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Custom Gates &amp; Automatic Openers</h3>
+                  <p data-i18n="service2.desc" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                    Custom driveway and entry gates paired with reliable automatic gate operator installation and service for Eagle, Viking, LiftMaster, and more.
+                  </p>
+                </div>
+                <div class="pt-gutter-md border-t border-outline mt-gutter-md">
+                  <a href="#estimate" data-i18n="services.inquire" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-primary-light transition-colors duration-state-change">
+                    <span>Request Estimate</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Pillar 3: Metal Buildings, Fences & Doors -->
+            <article
+              data-component-id="card-elevated"
+              data-component-type="card"
+              data-component-variant="elevated"
+              class="bg-surface-container border border-outline rounded-sm overflow-hidden flex flex-col h-full hover:border-outline-bronze transition-colors duration-state-change"
+            >
+              <div class="h-80 w-full bg-surface-container-high overflow-hidden">
+                <img
+                  src="./images/service_metal_buildings.jpg"
+                  alt="Modern dark-steel metal building, custom steel door, and iron perimeter fence"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div class="p-card-pad flex flex-col gap-gutter-sm flex-1 justify-between">
+                <div class="flex flex-col gap-gutter-sm">
+                  <span data-i18n="service3.tag" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Structural &amp; Perimeter Steel</span>
+                  <h3 data-i18n="service3.title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Metal Buildings, Fences &amp; Doors</h3>
+                  <p data-i18n="service3.desc" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                    Custom metal fences, metal buildings, custom steel entry doors, and heavy-duty metal structures engineered for Texas residential and commercial sites.
+                  </p>
+                </div>
+                <div class="pt-gutter-md border-t border-outline mt-gutter-md">
+                  <a href="#estimate" data-i18n="services.inquire" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-primary-light transition-colors duration-state-change">
+                    <span>Request Estimate</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Pillar 4: Trailers & Custom Welding Repairs -->
+            <article
+              data-component-id="card-elevated"
+              data-component-type="card"
+              data-component-variant="elevated"
+              class="bg-surface-container border border-outline rounded-sm overflow-hidden flex flex-col h-full hover:border-outline-bronze transition-colors duration-state-change"
+            >
+              <div class="h-80 w-full bg-surface-container-high overflow-hidden">
+                <img
+                  src="./images/service_trailers_welding.jpg"
+                  alt="Heavy-duty gooseneck trailer fabrication and welding repair in dark steel workshop"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div class="p-card-pad flex flex-col gap-gutter-sm flex-1 justify-between">
+                <div class="flex flex-col gap-gutter-sm">
+                  <span data-i18n="service4.tag" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Heavy-Duty &amp; Mobile Welding</span>
+                  <h3 data-i18n="service4.title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Trailers &amp; Custom Welding Repairs</h3>
+                  <p data-i18n="service4.desc" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                    Gooseneck trailer fabrication and repair, specialized boat welding repairs, and custom residential and commercial welding services.
+                  </p>
+                </div>
+                <div class="pt-gutter-md border-t border-outline mt-gutter-md">
+                  <a href="#estimate" data-i18n="services.inquire" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-primary-light transition-colors duration-state-change">
+                    <span>Request Estimate</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. GATE OPERATOR BRANDS STRIP -->
+      <section id="gate-openers" class="py-section-sm bg-surface-container border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-xl">
+            <div class="max-w-md flex flex-col gap-gutter-xs">
+              <span data-i18n="brands.eyebrow" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Automatic Gate Operators</span>
+              <h2 data-i18n="brands.title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Trusted Access Automation</h2>
+              <p data-i18n="brands.desc" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">
+                Professional installation and service for industry-leading residential and commercial gate opener systems.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-md flex-1">
+              <div class="bg-surface-container-high border border-outline rounded-sm px-gutter-lg py-gutter-lg flex items-center justify-center">
+                <span class="font-display text-headline-md tracking-wider uppercase text-on-surface">EAGLE</span>
+              </div>
+              <div class="bg-surface-container-high border border-outline rounded-sm px-gutter-lg py-gutter-lg flex items-center justify-center">
+                <span class="font-display text-headline-md tracking-wider uppercase text-on-surface">VIKING</span>
+              </div>
+              <div class="bg-surface-container-high border border-outline rounded-sm px-gutter-lg py-gutter-lg flex items-center justify-center">
+                <span class="font-display text-title-lg tracking-wider uppercase text-on-surface">LIFTMASTER</span>
+              </div>
+              <div class="bg-surface-container-high border border-outline-bronze rounded-sm px-gutter-lg py-gutter-lg flex items-center justify-center">
+                <span data-i18n="brands.more" class="font-label text-label-lg uppercase tracking-wider text-primary text-center">&amp; More</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. SERVICE AREA SECTION -->
+      <section id="service-area" class="py-section-lg bg-surface border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <!-- Left: Editorial Workshop Photo -->
+            <div class="lg:col-span-5">
+              <div class="border border-outline-bronze rounded-sm overflow-hidden bg-surface-container">
+                <img
+                  src="./images/service_area_workshop.jpg"
+                  alt="Precision wrought-iron metalwork and fabrication bench inside Angels Welding workshop"
+                  class="w-full h-[460px] object-cover"
+                />
+              </div>
+            </div>
+
+            <!-- Right: Coverage Copy + 4 City Cards -->
+            <div class="lg:col-span-7 flex flex-col gap-gutter-xl">
+              <div class="flex flex-col gap-gutter-sm">
+                <span data-i18n="area.eyebrow" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Texas Service Coverage</span>
+                <h2 data-i18n="area.title" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance">
+                  Serving Conroe &amp; Greater Houston
+                </h2>
+                <p data-i18n="area.desc" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-muted max-w-prose text-pretty">
+                  On-site fabrication, automatic gate installation, and custom residential &amp; commercial welding across Montgomery County and the Greater Houston corridor.
+                </p>
+              </div>
+
+              <!-- 4 City Cards -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <a
+                  href="#estimate"
+                  data-component-id="card-interactive"
+                  data-component-type="card"
+                  data-component-variant="interactive"
+                  class="bg-surface-container border border-outline rounded-sm p-gutter-lg hover:border-primary transition-colors duration-state-change block"
+                >
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Conroe, TX</h3>
+                    <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">location_on</span>
+                  </div>
+                  <p data-i18n="area.cityTag" class="font-label text-label-sm uppercase text-primary mt-gutter-xs" data-design-text-token="label-sm">Residential &amp; Commercial</p>
+                  <p data-i18n="area.conroeDesc" class="font-body text-body-md text-on-surface-muted mt-gutter-sm" data-design-text-token="body-md">Custom driveway gates, spiral stairs, and metal structures.</p>
+                </a>
+
+                <a
+                  href="#estimate"
+                  data-component-id="card-interactive"
+                  data-component-type="card"
+                  data-component-variant="interactive"
+                  class="bg-surface-container border border-outline rounded-sm p-gutter-lg hover:border-primary transition-colors duration-state-change block"
+                >
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Houston, TX</h3>
+                    <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">location_on</span>
+                  </div>
+                  <p data-i18n="area.cityTag" class="font-label text-label-sm uppercase text-primary mt-gutter-xs" data-design-text-token="label-sm">Residential &amp; Commercial</p>
+                  <p data-i18n="area.houstonDesc" class="font-body text-body-md text-on-surface-muted mt-gutter-sm" data-design-text-token="body-md">Architectural ironwork, commercial fencing, and gate operators.</p>
+                </a>
+
+                <a
+                  href="#estimate"
+                  data-component-id="card-interactive"
+                  data-component-type="card"
+                  data-component-variant="interactive"
+                  class="bg-surface-container border border-outline rounded-sm p-gutter-lg hover:border-primary transition-colors duration-state-change block"
+                >
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Huntsville, TX</h3>
+                    <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">location_on</span>
+                  </div>
+                  <p data-i18n="area.cityTag" class="font-label text-label-sm uppercase text-primary mt-gutter-xs" data-design-text-token="label-sm">Residential &amp; Commercial</p>
+                  <p data-i18n="area.huntsvilleDesc" class="font-body text-body-md text-on-surface-muted mt-gutter-sm" data-design-text-token="body-md">Metal buildings, ranch entry gates, and gooseneck trailer repair.</p>
+                </a>
+
+                <a
+                  href="#estimate"
+                  data-component-id="card-interactive"
+                  data-component-type="card"
+                  data-component-variant="interactive"
+                  class="bg-surface-container border border-outline rounded-sm p-gutter-lg hover:border-primary transition-colors duration-state-change block"
+                >
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Cleveland, TX</h3>
+                    <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">location_on</span>
+                  </div>
+                  <p data-i18n="area.cityTag" class="font-label text-label-sm uppercase text-primary mt-gutter-xs" data-design-text-token="label-sm">Residential &amp; Commercial</p>
+                  <p data-i18n="area.clevelandDesc" class="font-body text-body-md text-on-surface-muted mt-gutter-sm" data-design-text-token="body-md">Custom metal doors, iron fences, and boat welding repairs.</p>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. FREE ESTIMATE FORM & DIRECT CONTACT CARD -->
+      <section id="estimate" class="py-section-lg bg-surface-container border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+            <!-- Left Column: Direct Contact Card for Angel Garcia -->
+            <article
+              data-component-id="card-action"
+              data-component-type="card"
+              data-component-variant="action"
+              class="lg:col-span-5 bg-surface border border-outline-bronze rounded-sm p-card-pad flex flex-col gap-gutter-lg"
+            >
+              <header class="flex flex-col gap-gutter-xs">
+                <span data-i18n="contact.eyebrow" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Direct Contact</span>
+                <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Angel Garcia</h2>
+                <p data-i18n="contact.role" class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">Owner, Angels Welding</p>
+              </header>
+
+              <div class="flex flex-col gap-gutter-md pt-gutter-md border-t border-outline">
+                <!-- Phone -->
+                <a href="tel:9367605475" class="flex items-start gap-gutter-md group">
+                  <span class="material-symbols-outlined text-primary text-title-lg mt-0.5" aria-hidden="true">call</span>
+                  <div class="flex flex-col">
+                    <span data-i18n="contact.phoneLabel" class="font-label text-label-sm uppercase text-on-surface-muted">Phone</span>
+                    <span class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-state-change tabular-nums">(936) 760-5475</span>
+                  </div>
+                </a>
+
+                <!-- Email -->
+                <a href="mailto:angelswelding6973@gmail.com" class="flex items-start gap-gutter-md group">
+                  <span class="material-symbols-outlined text-primary text-title-lg mt-0.5" aria-hidden="true">mail</span>
+                  <div class="flex flex-col">
+                    <span data-i18n="contact.emailLabel" class="font-label text-label-sm uppercase text-on-surface-muted">Email</span>
+                    <span class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-state-change break-all">angelswelding6973@gmail.com</span>
+                  </div>
+                </a>
+
+                <!-- Service Areas -->
+                <div class="flex items-start gap-gutter-md">
+                  <span class="material-symbols-outlined text-primary text-title-lg mt-0.5" aria-hidden="true">map</span>
+                  <div class="flex flex-col">
+                    <span data-i18n="contact.areaLabel" class="font-label text-label-sm uppercase text-on-surface-muted">Service Area</span>
+                    <span class="font-body text-body-md text-on-surface">Conroe, Houston, Huntsville &amp; Cleveland, TX</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Bilingual Callout -->
+              <footer class="bg-surface-container-high border border-outline-bronze rounded-sm p-gutter-md flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">translate</span>
+                <div class="flex flex-col">
+                  <span data-i18n="contact.bilingualTitle" class="font-title text-title-md text-primary">Hablamos Español</span>
+                  <span data-i18n="contact.bilingualSub" class="font-body text-body-md text-on-surface-muted">Bilingual Service Available — Residential &amp; Commercial</span>
+                </div>
+              </footer>
+            </article>
+
+            <!-- Right Column: Polished Free Estimate Form -->
+            <div class="lg:col-span-7 bg-surface border border-outline rounded-sm p-card-pad">
+              <div class="flex flex-col gap-gutter-xs mb-gutter-xl">
+                <span data-i18n="form.eyebrow" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Free Estimate</span>
+                <h2 data-i18n="form.title" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Request a Project Quote</h2>
+                <p data-i18n="form.subtitle" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">
+                  Tell us about your gate, staircase, metal building, or welding repair project and we will follow up promptly.
+                </p>
+              </div>
+
+              <!-- Confirmation Banner (Hidden until submit) -->
+              <div id="form-confirmation" hidden role="status" class="mb-gutter-lg bg-surface-container-high border border-primary rounded-sm p-gutter-md flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-primary text-title-lg mt-0.5" aria-hidden="true">check_circle</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-i18n="form.confirmTitle" class="font-title text-title-md text-on-surface">Estimate Request Received</span>
+                  <p data-i18n="form.confirmBody" class="font-body text-body-md text-on-surface-muted">
+                    Thank you for contacting Angels Welding. Angel Garcia will review your project details and reach out shortly. For immediate assistance, call (936) 760-5475.
+                  </p>
+                </div>
+              </div>
+
+              <form id="estimate-form" class="flex flex-col gap-gutter-lg">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+                  <!-- Full Name -->
+                  <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-sm">
+                    <span data-i18n="form.nameLabel" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-muted">Full Name</span>
+                    <input
+                      id="input-name"
+                      type="text"
+                      required
+                      placeholder="Your full name"
+                      class="w-full bg-surface-container-high border border-outline rounded-sm px-gutter-md py-3 text-on-surface placeholder-on-surface-muted font-body text-body-md focus:border-primary focus:ring-0"
+                    />
+                  </label>
+
+                  <!-- Phone -->
+                  <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-sm">
+                    <span data-i18n="form.phoneLabel" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-muted">Phone Number</span>
+                    <input
+                      id="input-phone"
+                      type="tel"
+                      inputmode="tel"
+                      required
+                      placeholder="(936) 000-0000"
+                      class="w-full bg-surface-container-high border border-outline rounded-sm px-gutter-md py-3 text-on-surface placeholder-on-surface-muted font-body text-body-md focus:border-primary focus:ring-0"
+                    />
+                  </label>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+                  <!-- Email -->
+                  <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-sm">
+                    <span data-i18n="form.emailLabel" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-muted">Email Address</span>
+                    <div class="relative flex items-center">
+                      <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-on-surface-muted text-title-lg">mail</span>
+                      <input
+                        id="input-email"
+                        type="email"
+                        inputmode="email"
+                        required
+                        placeholder="you@example.com"
+                        class="w-full bg-surface-container-high border border-outline rounded-sm pl-10 pr-gutter-md py-3 text-on-surface placeholder-on-surface-muted font-body text-body-md focus:border-primary focus:ring-0"
+                      />
+                    </div>
+                  </label>
+
+                  <!-- Service Needed -->
+                  <label class="flex flex-col gap-gutter-sm">
+                    <span data-i18n="form.serviceLabel" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-muted">Service Needed</span>
+                    <select
+                      id="input-service"
+                      required
+                      class="w-full bg-surface-container-high border border-outline rounded-sm px-gutter-md py-3 text-on-surface font-body text-body-md focus:border-primary focus:ring-0"
+                    >
+                      <option value="spiral-stairs" data-i18n="form.opt1">Spiral Stairs &amp; Railings</option>
+                      <option value="custom-gates" data-i18n="form.opt2">Custom Gates &amp; Automatic Openers</option>
+                      <option value="metal-buildings" data-i18n="form.opt3">Metal Buildings, Fences &amp; Doors</option>
+                      <option value="trailers-repairs" data-i18n="form.opt4">Trailers &amp; Custom Welding Repairs</option>
+                    </select>
+                  </label>
+                </div>
+
+                <!-- Project Details -->
+                <label class="flex flex-col gap-gutter-sm">
+                  <span data-i18n="form.detailsLabel" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-muted">Project Details</span>
+                  <textarea
+                    id="input-details"
+                    rows="4"
+                    required
+                    placeholder="Share your location (Conroe, Houston, Huntsville, Cleveland), dimensions, or repair needs..."
+                    class="w-full bg-surface-container-high border border-outline rounded-sm px-gutter-md py-3 text-on-surface placeholder-on-surface-muted font-body text-body-md focus:border-primary focus:ring-0"
+                  ></textarea>
+                </label>
+
+                <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-sm">
+                  <button
+                    type="submit"
+                    data-component-id="button-primary"
+                    data-component-type="button"
+                    data-component-variant="primary"
+                    class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md bg-primary text-on-primary rounded-sm font-label text-label-lg uppercase tracking-wider hover:bg-primary-light transition-colors duration-state-change"
+                  >
+                    <span data-i18n="form.submit" data-design-text-token="label-lg">Submit Estimate Request</span>
+                  </button>
+                  <span data-i18n="form.note" class="font-body text-body-md text-on-surface-muted">Residential &amp; Commercial • Hablamos Español</span>
+                </div>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 7. CLEAN FOOTER -->
+    <footer class="bg-surface py-section-sm">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg pb-gutter-xl border-b border-outline">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-2 h-5 bg-primary inline-block" aria-hidden="true"></span>
+              <span class="font-display text-title-lg tracking-widest uppercase text-on-surface">ANGELS WELDING</span>
+            </div>
+            <p data-i18n="footer.tagline" class="font-body text-body-md text-on-surface-muted">
+              Owner: Angel Garcia • Conroe, Houston, Huntsville &amp; Cleveland, TX
+            </p>
+          </div>
+
+          <nav aria-label="Footer Navigation" class="flex flex-wrap items-center gap-gutter-xl">
+            <a href="#services" data-i18n="nav.services" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">Services</a>
+            <a href="#gate-openers" data-i18n="nav.openers" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">Gate Openers</a>
+            <a href="#service-area" data-i18n="nav.area" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">Service Area</a>
+            <a href="#estimate" data-i18n="nav.contact" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">Contact</a>
+          </nav>
+
+          <div class="flex flex-wrap items-center gap-gutter-lg">
+            <a href="tel:9367605475" class="font-label text-label-lg text-primary hover:text-primary-light transition-colors duration-state-change tabular-nums">(936) 760-5475</a>
+            <a href="mailto:angelswelding6973@gmail.com" class="font-body text-body-md text-on-surface-muted hover:text-on-surface transition-colors duration-state-change">angelswelding6973@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+          <p data-i18n="footer.copyright" class="font-body text-body-md text-on-surface-muted">
+            © 2026 Angels Welding. All rights reserved.
+          </p>
+          <p data-i18n="footer.bilingual" class="font-label text-label-sm uppercase text-primary">
+            Residential &amp; Commercial • Hablamos Español
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    const translations = {
+      en: {
+        "nav.services": "Services",
+        "nav.openers": "Gate Openers",
+        "nav.area": "Service Area",
+        "nav.contact": "Contact",
+        "nav.cta": "Free Estimate",
+        "hero.eyebrow": "CONROE & GREATER HOUSTON, TX • HABLAMOS ESPAÑOL",
+        "hero.headline": "Architectural Ironwork & Custom Welding",
+        "hero.subheadline": "Bespoke residential and commercial metalwork by Angel Garcia—custom wrought-iron gates, spiral staircases, metal buildings, automatic gate operators, and precision welding repairs.",
+        "hero.ctaPrimary": "Request Free Estimate",
+        "hero.ctaSecondary": "Call (936) 760-5475",
+        "services.eyebrow": "Craftsmanship & Capabilities",
+        "services.title": "Custom Fabrication & Welding Services",
+        "services.subtitle": "Built for residential estates and commercial properties with enduring structural integrity and clean architectural lines.",
+        "services.inquire": "Request Estimate",
+        "service1.tag": "Fabrication & Repair",
+        "service1.title": "Spiral Stairs & Railings",
+        "service1.desc": "Custom spiral staircases, interior and exterior stair railings, and architectural balcony railings—precision fabricated and repaired to fit your space.",
+        "service2.tag": "Driveway & Entry Automation",
+        "service2.title": "Custom Gates & Automatic Openers",
+        "service2.desc": "Custom driveway and entry gates paired with reliable automatic gate operator installation and service for Eagle, Viking, LiftMaster, and more.",
+        "service3.tag": "Structural & Perimeter Steel",
+        "service3.title": "Metal Buildings, Fences & Doors",
+        "service3.desc": "Custom metal fences, metal buildings, custom steel entry doors, and heavy-duty metal structures engineered for Texas residential and commercial sites.",
+        "service4.tag": "Heavy-Duty & Mobile Welding",
+        "service4.title": "Trailers & Custom Welding Repairs",
+        "service4.desc": "Gooseneck trailer fabrication and repair, specialized boat welding repairs, and custom residential and commercial welding services.",
+        "brands.eyebrow": "Automatic Gate Operators",
+        "brands.title": "Trusted Access Automation",
+        "brands.desc": "Professional installation and service for industry-leading residential and commercial gate opener systems.",
+        "brands.more": "& More",
+        "area.eyebrow": "Texas Service Coverage",
+        "area.title": "Serving Conroe & Greater Houston",
+        "area.desc": "On-site fabrication, automatic gate installation, and custom residential & commercial welding across Montgomery County and the Greater Houston corridor.",
+        "area.cityTag": "Residential & Commercial",
+        "area.conroeDesc": "Custom driveway gates, spiral stairs, and metal structures.",
+        "area.houstonDesc": "Architectural ironwork, commercial fencing, and gate operators.",
+        "area.huntsvilleDesc": "Metal buildings, ranch entry gates, and gooseneck trailer repair.",
+        "area.clevelandDesc": "Custom metal doors, iron fences, and boat welding repairs.",
+        "contact.eyebrow": "Direct Contact",
+        "contact.role": "Owner, Angels Welding",
+        "contact.phoneLabel": "Phone",
+        "contact.emailLabel": "Email",
+        "contact.areaLabel": "Service Area",
+        "contact.bilingualTitle": "Hablamos Español",
+        "contact.bilingualSub": "Bilingual Service Available — Residential & Commercial",
+        "form.eyebrow": "Free Estimate",
+        "form.title": "Request a Project Quote",
+        "form.subtitle": "Tell us about your gate, staircase, metal building, or welding repair project and we will follow up promptly.",
+        "form.confirmTitle": "Estimate Request Received",
+        "form.confirmBody": "Thank you for contacting Angels Welding. Angel Garcia will review your project details and reach out shortly. For immediate assistance, call (936) 760-5475.",
+        "form.nameLabel": "Full Name",
+        "form.phoneLabel": "Phone Number",
+        "form.emailLabel": "Email Address",
+        "form.serviceLabel": "Service Needed",
+        "form.opt1": "Spiral Stairs & Railings",
+        "form.opt2": "Custom Gates & Automatic Openers",
+        "form.opt3": "Metal Buildings, Fences & Doors",
+        "form.opt4": "Trailers & Custom Welding Repairs",
+        "form.detailsLabel": "Project Details",
+        "form.submit": "Submit Estimate Request",
+        "form.note": "Residential & Commercial • Hablamos Español",
+        "footer.tagline": "Owner: Angel Garcia • Conroe, Houston, Huntsville & Cleveland, TX",
+        "footer.copyright": "© 2026 Angels Welding. All rights reserved.",
+        "footer.bilingual": "Residential & Commercial • Hablamos Español"
+      },
+      es: {
+        "nav.services": "Servicios",
+        "nav.openers": "Motores de Portón",
+        "nav.area": "Área de Servicio",
+        "nav.contact": "Contacto",
+        "nav.cta": "Estimado Gratis",
+        "hero.eyebrow": "CONROE Y EL GRAN HOUSTON, TX • HABLAMOS ESPAÑOL",
+        "hero.headline": "Herrería Arquitectónica y Soldadura a la Medida",
+        "hero.subheadline": "Trabajo en metal residencial y comercial por Angel Garcia: portones de hierro forjado, escaleras de caracol, edificios metálicos, motores automáticos y reparaciones de soldadura.",
+        "hero.ctaPrimary": "Solicitar Estimado Gratis",
+        "hero.ctaSecondary": "Llamar (936) 760-5475",
+        "services.eyebrow": "Artesanía y Capacidades",
+        "services.title": "Fabricación a la Medida y Soldadura",
+        "services.subtitle": "Construido para residencias y propiedades comerciales con integridad estructural duradera y líneas arquitectónicas limpias.",
+        "services.inquire": "Solicitar Estimado",
+        "service1.tag": "Fabricación y Reparación",
+        "service1.title": "Escaleras de Caracol y Barandales",
+        "service1.desc": "Escaleras de caracol a la medida, barandales interiores y exteriores, y barandales arquitectónicos para balcones fabricados y reparados con precisión.",
+        "service2.tag": "Automatización de Entradas",
+        "service2.title": "Portones y Motores Automáticos",
+        "service2.desc": "Portones de entrada y cochera a la medida con instalación y servicio de operadores automáticos Eagle, Viking, LiftMaster y más.",
+        "service3.tag": "Acero Estructural y Perimetral",
+        "service3.title": "Edificios Metálicos, Cercas y Puertas",
+        "service3.desc": "Cercas metálicas a la medida, edificios de metal, puertas metálicas personalizadas y estructuras de acero para proyectos residenciales y comerciales.",
+        "service4.tag": "Soldadura Pesada y Móvil",
+        "service4.title": "Remolques y Reparaciones de Soldadura",
+        "service4.desc": "Fabricación y reparación de remolques cuello de ganso (gooseneck), reparaciones de soldadura para botes y soldadura residencial y comercial.",
+        "brands.eyebrow": "Operadores Automáticos",
+        "brands.title": "Automatización de Acceso Confiable",
+        "brands.desc": "Instalación y servicio profesional para sistemas líderes de motores automáticos residenciales y comerciales.",
+        "brands.more": "y Más",
+        "area.eyebrow": "Cobertura en Texas",
+        "area.title": "Sirviendo a Conroe y el Gran Houston",
+        "area.desc": "Fabricación en sitio, instalación de portones automáticos y soldadura residencial y comercial en el Condado de Montgomery y el Gran Houston.",
+        "area.cityTag": "Residencial y Comercial",
+        "area.conroeDesc": "Portones de entrada, escaleras de caracol y estructuras metálicas.",
+        "area.houstonDesc": "Herrería arquitectónica, cercas comerciales y motores de portón.",
+        "area.huntsvilleDesc": "Edificios metálicos, portones de rancho y remolques cuello de ganso.",
+        "area.clevelandDesc": "Puertas metálicas a la medida, cercas de hierro y soldadura de botes.",
+        "contact.eyebrow": "Contacto Directo",
+        "contact.role": "Propietario, Angels Welding",
+        "contact.phoneLabel": "Teléfono",
+        "contact.emailLabel": "Correo Electrónico",
+        "contact.areaLabel": "Área de Servicio",
+        "contact.bilingualTitle": "Hablamos Español",
+        "contact.bilingualSub": "Servicio Bilingüe Disponible — Residencial y Comercial",
+        "form.eyebrow": "Estimado Gratis",
+        "form.title": "Solicite una Cotización",
+        "form.subtitle": "Cuéntenos sobre su portón, escalera, edificio metálico o reparación de soldadura y le responderemos a la brevedad.",
+        "form.confirmTitle": "Solicitud de Estimado Recibida",
+        "form.confirmBody": "Gracias por contactar a Angels Welding. Angel Garcia revisará los detalles de su proyecto y se comunicará pronto. Para atención inmediata, llame al (936) 760-5475.",
+        "form.nameLabel": "Nombre Completo",
+        "form.phoneLabel": "Número de Teléfono",
+        "form.emailLabel": "Correo Electrónico",
+        "form.serviceLabel": "Servicio Necesitado",
+        "form.opt1": "Escaleras de Caracol y Barandales",
+        "form.opt2": "Portones y Motores Automáticos",
+        "form.opt3": "Edificios Metálicos, Cercas y Puertas",
+        "form.opt4": "Remolques y Reparaciones de Soldadura",
+        "form.detailsLabel": "Detalles del Proyecto",
+        "form.submit": "Enviar Solicitud de Estimado",
+        "form.note": "Residencial y Comercial • Hablamos Español",
+        "footer.tagline": "Propietario: Angel Garcia • Conroe, Houston, Huntsville y Cleveland, TX",
+        "footer.copyright": "© 2026 Angels Welding. Todos los derechos reservados.",
+        "footer.bilingual": "Residencial y Comercial • Hablamos Español"
+      }
+    };
+
+    const placeholders = {
+      en: {
+        name: "Your full name",
+        phone: "(936) 000-0000",
+        email: "you@example.com",
+        details: "Share your location (Conroe, Houston, Huntsville, Cleveland), dimensions, or repair needs..."
+      },
+      es: {
+        name: "Su nombre completo",
+        phone: "(936) 000-0000",
+        email: "correo@ejemplo.com",
+        details: "Comparta su ubicación (Conroe, Houston, Huntsville, Cleveland), medidas o detalles de reparación..."
+      }
+    };
+
+    function setLanguage(lang) {
+      document.documentElement.lang = lang;
+      const dict = translations[lang];
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) {
+          if (el.tagName === "A" && el.querySelector("span:first-child") && key === "services.inquire") {
+            el.querySelector("span:first-child").textContent = dict[key];
+          } else {
+            el.textContent = dict[key];
+          }
+        }
+      });
+
+      const ph = placeholders[lang];
+      document.getElementById("input-name").placeholder = ph.name;
+      document.getElementById("input-phone").placeholder = ph.phone;
+      document.getElementById("input-email").placeholder = ph.email;
+      document.getElementById("input-details").placeholder = ph.details;
+
+      const btnEn = document.getElementById("lang-en");
+      const btnEs = document.getElementById("lang-es");
+      if (lang === "en") {
+        btnEn.className = "px-3 py-1 rounded-full font-label text-label-sm uppercase bg-primary text-on-primary transition-colors duration-state-change";
+        btnEn.setAttribute("aria-pressed", "true");
+        btnEs.className = "px-3 py-1 rounded-full font-label text-label-sm uppercase text-on-surface-muted hover:text-on-surface transition-colors duration-state-change";
+        btnEs.setAttribute("aria-pressed", "false");
+      } else {
+        btnEs.className = "px-3 py-1 rounded-full font-label text-label-sm uppercase bg-primary text-on-primary transition-colors duration-state-change";
+        btnEs.setAttribute("aria-pressed", "true");
+        btnEn.className = "px-3 py-1 rounded-full font-label text-label-sm uppercase text-on-surface-muted hover:text-on-surface transition-colors duration-state-change";
+        btnEn.setAttribute("aria-pressed", "false");
+      }
+    }
+
+    document.getElementById("estimate-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const banner = document.getElementById("form-confirmation");
+      banner.hidden = false;
+      this.reset();
+      banner.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+  </script>
+
+  <script id="scroll-reveal-script">
+    (function () {
+      const targets = document.querySelectorAll('section:not(:first-of-type), footer, [data-reveal]');
+      if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        return;
+      }
+      targets.forEach((el) => el.classList.add('reveal-on-scroll'));
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.08, rootMargin: '0px 0px -40px 0px' }
+      );
+      targets.forEach((el) => observer.observe(el));
+      // Fallback: ensure elements already in or above viewport become visible immediately
+      setTimeout(() => {
+        targets.forEach((el) => {
+          const rect = el.getBoundingClientRect();
+          if (rect.top < window.innerHeight) {
+            el.classList.add('is-visible');
+          }
+        });
+      }, 150);
+    })();
+  </script>
+</body>
+</html>
