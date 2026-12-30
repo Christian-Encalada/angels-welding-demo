@@ -1,0 +1,33 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = 'Angels Welding | Custom Metal Fabrication & Gate Operators — Conroe & Houston, TX',
+  description = 'Custom welding, spiral stairs, stair & balcony railings, driveway gates, automatic gate operator installation (Eagle, Viking, LiftMaster & more), metal fences, metal buildings, gooseneck trailers & boat welding repairs serving Conroe, Houston, Huntsville & Cleveland, TX.',
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#0a0b0d" />
+    <title>{title}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-forge-950 text-alabaster selection:bg-amber-spark/30 selection:text-alabaster">
+    <slot />
+  </body>
+</html>
